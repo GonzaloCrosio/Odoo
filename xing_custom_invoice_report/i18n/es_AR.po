@@ -1,0 +1,441 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* xing_custom_invoice_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-12 22:45+0000\n"
+"PO-Revision-Date: 2026-07-12 22:45+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: xing_custom_invoice_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_invoice_report.report_invoice_document
+msgid "<span>Lot</span>"
+msgstr "<span>Lote</span>"
+
+#. module: xing_custom_invoice_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_invoice_report.view_company_form_invoice
+msgid "<span>Lots will only appear on the normal invoice.</span>"
+msgstr "<span>Los lotes solo aparecerán en la factura normal.</span>"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_lot_name_in_column
+msgid "Add Lot Name Column in Invoice"
+msgstr "Agregar Columna Nombre de Lote"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_partner_city
+msgid "Add Partner City in Invoice"
+msgstr "Agregar Ciudad del Partner"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_partner_country
+msgid "Add Partner Country in Invoice"
+msgstr "Agregar País del Partner"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_partner_email
+msgid "Add Partner Email in Invoice"
+msgstr "Agregar Email del Partner"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_partner_mobile
+msgid "Add Partner Mobile in Invoice"
+msgstr "Agregar Celular del Partner"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_partner_name
+msgid "Add Partner Name in Invoice"
+msgstr "Agregar Nombre del Partner"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_partner_phone
+msgid "Add Partner Phone in Invoice"
+msgstr "Agregar Teléfono del Partner"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_partner_reference
+msgid "Add Partner Reference in Invoice"
+msgstr "Agregar Referencia del Partner"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_partner_state
+msgid "Add Partner State in Invoice"
+msgstr "Agregar Provincia del Partner"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_partner_street
+msgid "Add Partner Street in Invoice"
+msgstr "Agregar Calle del Partner"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_partner_street2
+msgid "Add Partner Street2 in Invoice"
+msgstr "Agregar Calle 2 del Partner"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_partner_vat
+msgid "Add Partner VAT in Invoice"
+msgstr "Agregar CUIT del Partner"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_partner_website
+msgid "Add Partner Website in Invoice"
+msgstr "Agregar Sitio Web del Partner"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_partner_zip
+msgid "Add Partner Zip in Invoice"
+msgstr "Agregar Código Postal del Partner"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_description_reference_column
+msgid "Add Product Reference Column in Invoice"
+msgstr "Agregar Columna Referencia de Producto"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_description_sale
+msgid "Add Product Sale Description Column in Invoice"
+msgstr "Agregar Columna Descripción de Venta del Producto"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_shipping_partner_city
+msgid "Add Shipping Partner City in Invoice"
+msgstr "Agregar Ciudad del Partner de Envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_shipping_partner_country
+msgid "Add Shipping Partner Country in Invoice"
+msgstr "Agregar País del Partner de Envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_shipping_partner_email
+msgid "Add Shipping Partner Email in Invoice"
+msgstr "Agregar Email del Partner de Envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_shipping_partner_mobile
+msgid "Add Shipping Partner Mobile in Invoice"
+msgstr "Agregar Celular del Partner de Envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_shipping_partner_name
+msgid "Add Shipping Partner Name in Invoice"
+msgstr "Agregar Nombre del Partner de Envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_shipping_partner_phone
+msgid "Add Shipping Partner Phone in Invoice"
+msgstr "Agregar Teléfono del Partner de Envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_shipping_partner_reference
+msgid "Add Shipping Partner Reference in Invoice"
+msgstr "Agregar Referencia del Partner de Envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_shipping_partner_state
+msgid "Add Shipping Partner State in Invoice"
+msgstr "Agregar Provincia del Partner de Envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_shipping_partner_street
+msgid "Add Shipping Partner Street in Invoice"
+msgstr "Agregar Calle del Partner de Envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_shipping_partner_street2
+msgid "Add Shipping Partner Street2 in Invoice"
+msgstr "Agregar Calle 2 del Partner de Envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_shipping_partner_vat
+msgid "Add Shipping Partner VAT in Invoice"
+msgstr "Agregar CUIT del Partner de Envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_shipping_partner_website
+msgid "Add Shipping Partner Website in Invoice"
+msgstr "Agregar Sitio Web del Partner de Envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_shipping_partner_zip
+msgid "Add Shipping Partner Zip in Invoice"
+msgstr "Agregar Código Postal del Partner de Envío"
+
+#. module: xing_custom_invoice_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_invoice_report.view_company_form_invoice
+msgid "Changes to the totals table affect both orders and invoices."
+msgstr "Los cambios en la tabla de totales afectan tanto a las órdenes como a las facturas."
+
+#. module: xing_custom_invoice_report
+#: model:ir.model,name:xing_custom_invoice_report.model_res_company
+msgid "Companies"
+msgstr "Empresas"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_custom_address
+msgid "Custom Address in Invoice"
+msgstr "Dirección Personalizada"
+
+#. module: xing_custom_invoice_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_invoice_report.view_company_form_invoice
+msgid "Custom Invoice"
+msgstr "Factura Personalizada"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__decimals_discount_invoice
+msgid "Decimals Discount in Invoice"
+msgstr "Decimales de Descuento"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__decimals_price_invoice
+msgid "Decimals Price in Invoice"
+msgstr "Decimales de Precio"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__decimals_quantity_invoice
+msgid "Decimals Quantity in Invoice"
+msgstr "Decimales de Cantidad"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__decimals_subtotal_invoice
+msgid "Decimals Subtotal in Invoice"
+msgstr "Decimales de Subtotal"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__display_name
+msgid "Display Name"
+msgstr "Nombre en pantalla"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__id
+msgid "ID"
+msgstr "ID"
+
+#. module: xing_custom_invoice_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_invoice_report.view_company_form_invoice
+msgid "Invoice"
+msgstr "Factura"
+
+#. module: xing_custom_invoice_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_invoice_report.view_company_form_invoice
+msgid "Invoice Address"
+msgstr "Dirección de Facturación"
+
+#. module: xing_custom_invoice_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_invoice_report.view_company_form_invoice
+msgid "Invoice Footer"
+msgstr "Pie de Factura"
+
+#. module: xing_custom_invoice_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_invoice_report.view_company_form_invoice
+msgid "Invoice Header"
+msgstr "Encabezado de Factura"
+
+#. module: xing_custom_invoice_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_invoice_report.view_company_form_invoice
+msgid "Invoice Table"
+msgstr "Tabla de Factura"
+
+#. module: xing_custom_invoice_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_invoice_report.report_invoice_document
+msgid "Reference"
+msgstr "Referencia"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_customer_code
+msgid "Remove Customer Code in Invoice"
+msgstr "Quitar Código de Cliente"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_date
+msgid "Remove Date in Invoice"
+msgstr "Quitar Fecha"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_delivery_date
+msgid "Remove Delivery Date in Invoice"
+msgstr "Quitar Fecha de Entrega"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_description
+msgid "Remove Description in Invoice"
+msgstr "Quitar Descripción"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_discount
+msgid "Remove Discount in Invoice"
+msgstr "Quitar Descuento"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_due_date
+msgid "Remove Due Date in Invoice"
+msgstr "Quitar Fecha de Vencimiento"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_fiscal_position
+msgid "Remove Fiscal Position in Invoice"
+msgstr "Quitar Posición Fiscal"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_incoterm
+msgid "Remove Incoterm in Invoice"
+msgstr "Quitar Incoterm"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_line_subtotal
+msgid "Remove Line Subtotal in Invoice"
+msgstr "Quitar Subtotal de Línea"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_name
+msgid "Remove Name in Invoice"
+msgstr "Quitar Nombre"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_comment
+msgid "Remove Note for settings in Invoice"
+msgstr "Quitar Nota para configuración"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_notes
+msgid "Remove Notes in Invoice"
+msgstr "Quitar Notas"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_payment_communication
+msgid "Remove Payment Communication in Invoice"
+msgstr "Quitar Comunicación de Pago"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_payment_term_id
+msgid "Remove Payment Term in Invoice"
+msgstr "Quitar Plazo de Pago"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_payments_table
+msgid "Remove Payments Table in Invoice"
+msgstr "Quitar Tabla de Pagos"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_payments_words_table
+msgid "Remove Payments Words in Invoice"
+msgstr "Quitar Pagos en Palabras"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_description_reference
+msgid "Remove Product Reference-Description in Invoice"
+msgstr "Quitar Referencia-Descripción del Producto"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_qrcode
+msgid "Remove QR Code in Invoice"
+msgstr "Quitar Código QR"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_quantity
+msgid "Remove Quantity in Invoice"
+msgstr "Quitar Cantidad"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_reference
+msgid "Remove Reference in Invoice"
+msgstr "Quitar Referencia"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_rounding_total
+msgid "Remove Rounding in Total Table"
+msgstr "Quitar Redondeo en Tabla de Totales"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_section
+msgid "Remove Section in Invoice"
+msgstr "Quitar Sección"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_source
+msgid "Remove Source in Invoice"
+msgstr "Quitar Origen"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_subtotal
+msgid "Remove Subtotal in Invoice"
+msgstr "Quitar Subtotal"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_total_subtotal
+msgid "Remove Subtotal in Total Table"
+msgstr "Quitar Subtotal en Tabla de Totales"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_show_payment_term_details
+msgid "Remove Table Payment Term in Invoice"
+msgstr "Quitar Tabla de Plazo de Pago"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_taxes
+msgid "Remove Taxes in Invoice"
+msgstr "Quitar Impuestos"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_total_taxes
+msgid "Remove Taxes in Total Table"
+msgstr "Quitar Impuestos en Tabla de Totales"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_total_table
+msgid "Remove Total Table in Invoice"
+msgstr "Quitar Tabla de Totales"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_total_total
+msgid "Remove Total in Total Table"
+msgstr "Quitar Total en Tabla de Totales"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_unit_price
+msgid "Remove Unit Price in Invoice"
+msgstr "Quitar Precio Unitario"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_units_invoice
+msgid "Remove Units in Invoice"
+msgstr "Quitar Unidades"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_no_shipping
+msgid "Remove address no shipping in Invoice"
+msgstr "Quitar dirección sin envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_address_not_same_shipping
+msgid "Remove address not same as shipping in Invoice"
+msgstr "Quitar dirección distinta de la de envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_address_same_shipping
+msgid "Remove address same as shipping in Invoice"
+msgstr "Quitar dirección igual a la de envío"
+
+#. module: xing_custom_invoice_report
+#: model:ir.model.fields,field_description:xing_custom_invoice_report.field_res_company__check_invoice_shipping_address_block
+msgid "Remove shipping address block in Invoice"
+msgstr "Quitar bloque de dirección de envío"
+
+#. module: xing_custom_invoice_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_invoice_report.report_invoice_document
+msgid "Shipping Address"
+msgstr "Dirección de Envío"
+
+#. module: xing_custom_invoice_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_invoice_report.view_company_form_invoice
+msgid "Total Table"
+msgstr "Tabla de Totales"

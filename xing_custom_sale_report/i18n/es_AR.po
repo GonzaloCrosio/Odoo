@@ -1,0 +1,391 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* xing_custom_sale_report
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-12 23:26+0000\n"
+"PO-Revision-Date: 2026-07-13 01:28+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.4.2\n"
+
+#. module: xing_custom_sale_report
+#: model:ir.actions.report,print_report_name:xing_custom_sale_report.action_report_sale_report_unvalued
+msgid ""
+"(object.state in ('draft', 'sent') and\n"
+"            'Quotation - %s' % (object.name)) or 'Order - %s' % (object.name)\n"
+"        "
+msgstr ""
+
+#. module: xing_custom_sale_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_sale_report.report_saleorder_sale_custom
+msgid "<strong>Shipping Address</strong>"
+msgstr "<strong>Dirección de Envío</strong>"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_partner_city
+msgid "Add Partner City in sale"
+msgstr "Agregar ciudad del cliente"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_partner_country
+msgid "Add Partner Country in sale"
+msgstr "Agregar país del cliente"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_partner_email
+msgid "Add Partner Email in sale"
+msgstr "Agregar correo del cliente"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_partner_name
+msgid "Add Partner Name in sale"
+msgstr "Agregar nombre del cliente"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_partner_phone
+msgid "Add Partner Phone in sale"
+msgstr "Agregar teléfono del cliente"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_partner_reference
+msgid "Add Partner Reference in sale"
+msgstr "Agregar referencia del cliente"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_partner_state
+msgid "Add Partner State in sale"
+msgstr "Agregar provincia del cliente"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_partner_street
+msgid "Add Partner Street in sale"
+msgstr "Agregar calle del cliente"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_partner_street2
+msgid "Add Partner Street2 in sale"
+msgstr "Agregar calle 2 del cliente"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_partner_vat
+msgid "Add Partner VAT in sale"
+msgstr "Agregar CUIT/IVA del cliente"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_partner_website
+msgid "Add Partner Website in sale"
+msgstr "Agregar sitio web del cliente"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_partner_zip
+msgid "Add Partner Zip in sale"
+msgstr "Agregar código postal del cliente"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_description_product_description
+msgid "Add Product Sale Description in Sale Order"
+msgstr "Agregar descripción de venta del producto"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_reference_column
+msgid "Add Reference Column in Sale Order"
+msgstr "Agregar columna Referencia"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_shipping_partner_city
+msgid "Add Shipping Partner City in sale"
+msgstr "Agregar ciudad de envío"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_shipping_partner_country
+msgid "Add Shipping Partner Country in sale"
+msgstr "Agregar país de envío"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_shipping_partner_email
+msgid "Add Shipping Partner Email in sale"
+msgstr "Agregar correo de envío"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_shipping_partner_name
+msgid "Add Shipping Partner Name in sale"
+msgstr "Agregar nombre de envío"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_shipping_partner_phone
+msgid "Add Shipping Partner Phone in sale"
+msgstr "Agregar teléfono de envío"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_shipping_partner_reference
+msgid "Add Shipping Partner Reference in sale"
+msgstr "Agregar referencia de envío"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_shipping_partner_state
+msgid "Add Shipping Partner State in sale"
+msgstr "Agregar provincia de envío"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_shipping_partner_street
+msgid "Add Shipping Partner Street in sale"
+msgstr "Agregar calle de envío"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_shipping_partner_street2
+msgid "Add Shipping Partner Street2 in sale"
+msgstr "Agregar calle 2 de envío"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_shipping_partner_vat
+msgid "Add Shipping Partner VAT in sale"
+msgstr "Agregar CUIT/IVA de envío"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_shipping_partner_website
+msgid "Add Shipping Partner Website in sale"
+msgstr "Agregar sitio web de envío"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_shipping_partner_zip
+msgid "Add Shipping Partner Zip in sale"
+msgstr "Agregar código postal de envío"
+
+#. module: xing_custom_sale_report
+#: model:ir.model,name:xing_custom_sale_report.model_res_company
+msgid "Companies"
+msgstr "Empresas"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_custom_address
+msgid "Custom Address in Sale Order"
+msgstr "Dirección personalizada"
+
+#. module: xing_custom_sale_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_sale_report.view_company_form_sale
+msgid "Custom Sale"
+msgstr "Pedido Personalizado"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_decimals_discount
+msgid "Decimals Discount in Sale"
+msgstr "Decimales del descuento"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_decimals_price
+msgid "Decimals Price in Sale"
+msgstr "Decimales del precio"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_decimals_quantity
+msgid "Decimals Quantity in Sale"
+msgstr "Decimales de la cantidad"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_decimals_subtotal
+msgid "Decimals Subtotal in Sale"
+msgstr "Decimales del subtotal"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__display_name
+msgid "Display Name"
+msgstr "Nombre en pantalla"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__id
+msgid "ID"
+msgstr ""
+
+#. module: xing_custom_sale_report
+#: model:ir.actions.report,name:xing_custom_sale_report.action_report_sale_report_unvalued
+msgid "Quotation / Order (unvalued)"
+msgstr "Pedido sin Valorar"
+
+#. module: xing_custom_sale_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_sale_report.report_saleorder_sale_custom
+msgid "Reference"
+msgstr "Referencia"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_date
+msgid "Remove Date in Sale Order"
+msgstr "Quitar fecha"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_description_column
+msgid "Remove Description Column in Sale Order"
+msgstr "Quitar columna Descripción"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_discount_column
+msgid "Remove Discount Column in Sale Order"
+msgstr "Quitar columna Descuento"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_due_date
+msgid "Remove Due Date in Sale Order"
+msgstr "Quitar fecha de vencimiento"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_fiscal_position_remark
+msgid "Remove Fiscal Position in Sale"
+msgstr "Quitar posición fiscal"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_customer_address
+msgid "Remove Invoicing and Shipping Address Customer Address in Sale Order"
+msgstr "Quitar direcciones de facturación y envío"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_note_settings
+msgid "Remove Note Settings in Sale"
+msgstr "Quitar configuración de notas"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_note
+msgid "Remove Note in Sale"
+msgstr "Quitar nota"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_name_order
+msgid "Remove Number in Sale Order"
+msgstr "Quitar número"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_not_order
+msgid "Remove Order in Sale Order"
+msgstr "Quitar pedido"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_packaging_word
+msgid "Remove Packaging Word in Sale Order"
+msgstr "Quitar palabra Paquetes"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_price_column
+msgid "Remove Price Column in Sale Order"
+msgstr "Quitar columna Precio"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_not_proforma
+msgid "Remove Proforma in Sale Order"
+msgstr "Quitar proforma"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_quantity_column
+msgid "Remove Quantity Column in Sale Order"
+msgstr "Quitar columna Cantidad"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_not_quotation
+msgid "Remove Quotation in Sale Order"
+msgstr "Quitar presupuesto"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_reference
+msgid "Remove Reference in Sale Order"
+msgstr "Quitar referencia"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_description_column_product_name
+msgid "Remove Reference-Description Column in Sale Order"
+msgstr "Quitar columna Referencia-Descripción"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_salesperson
+msgid "Remove Salesperson in Sale Order"
+msgstr "Quitar vendedor"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_section
+msgid "Remove Sections in Sale"
+msgstr "Quitar secciones"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_signature
+msgid "Remove Signature in Sale"
+msgstr "Quitar firma"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_total_column
+msgid "Remove Subtotal Column in Sale Order"
+msgstr "Quitar columna Subtotal"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_subtotal_row
+msgid "Remove Subtotal row in Sale"
+msgstr "Quitar fila de subtotal"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_taxes_column
+msgid "Remove Taxes Column in Sale Order"
+msgstr "Quitar columna Impuestos"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_terms_payments
+msgid "Remove Terms of Payment in Sale"
+msgstr "Quitar condiciones de pago"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_not_title
+msgid "Remove Title in Sale Order"
+msgstr "Quitar título"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_total_table
+msgid "Remove Total Table in Sale"
+msgstr "Quitar tabla de totales"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__sale_units_word
+msgid "Remove Units Word in Sale Order"
+msgstr "Quitar palabra Unidades"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_block_address
+msgid "Remove shipping address block in Sale Order"
+msgstr "Quitar bloque de dirección"
+
+#. module: xing_custom_sale_report
+#: model:ir.model.fields,field_description:xing_custom_sale_report.field_res_company__check_sale_partner_address
+msgid "Remove uniqle Customer Address in Sale Order"
+msgstr "Quitar dirección de contacto del cliente"
+
+#. module: xing_custom_sale_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_sale_report.view_company_form_sale
+msgid "Sale Address"
+msgstr "Dirección"
+
+#. module: xing_custom_sale_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_sale_report.view_company_form_sale
+msgid "Sale Footer"
+msgstr "Pie de Página"
+
+#. module: xing_custom_sale_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_sale_report.view_company_form_sale
+msgid "Sale Header"
+msgstr "Encabezado"
+
+#. module: xing_custom_sale_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_sale_report.view_company_form_sale
+msgid "Sale Informations Header"
+msgstr "Encabezado"
+
+#. module: xing_custom_sale_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_sale_report.view_company_form_sale
+msgid "Sale Reports"
+msgstr "Pedido de Venta"
+
+#. module: xing_custom_sale_report
+#: model_terms:ir.ui.view,arch_db:xing_custom_sale_report.view_company_form_sale
+msgid "Sale Table"
+msgstr "Tabla"
